@@ -181,4 +181,4 @@ minikube
 kubectl
 
 # Temporary test files
-/tmp/multus-test-pod.yaml
+/tmp/multus-test-pod.yamlbandit-detailed.json
